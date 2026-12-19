@@ -1,5 +1,3 @@
-//go:build wasm
-
 package await
 
 // Error represents an error returned by the await package.

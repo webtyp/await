@@ -1,9 +1,7 @@
-//go:build wasm
-
 package await
 
 import (
-	"syscall/js"
+	"webtyp.com/js"
 )
 
 // Promise blocks until p settles, via .then/.catch.

@@ -1,9 +1,7 @@
-//go:build wasm
-
 package await
 
 import (
-	"syscall/js"
+	"webtyp.com/js"
 )
 
 // Request blocks until an IndexedDB request fires "success" or "error", and

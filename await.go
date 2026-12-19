@@ -1,9 +1,7 @@
-//go:build wasm
-
 package await
 
 import (
-	"syscall/js"
+	"webtyp.com/js"
 )
 
 // Event blocks the calling goroutine until target fires exactly one of the
